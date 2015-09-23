@@ -44,7 +44,7 @@ This is an up-to-date default config:
 
     `database=Mutes`  
 
-    `host="null"`  
+    `host="localhost"`  
 
     `password=cat`  
 
