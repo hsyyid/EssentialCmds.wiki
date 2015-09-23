@@ -2,39 +2,39 @@ This is an up-to-date default config:
 
 `afk {  `
   
-    `kick {`  
+    kick {  
 
-        `timer=30000`  
+        timer=30000
 
-        `use=false`  
+        use=false
 
-    `}`  
+    }
 
-    `timer=30000`  
+    timer=30000
 
 `}`  
 
 `back {`  
 
-    `users {`  
+    users { 
 
-    `}`  
+    } 
 
 `}`  
 
 `chat {`  
 
-    `firstcharacter="<"`  
+    firstcharacter="<" 
 
-    `lastcharacter=">"`  
+    lastcharacter=">" 
 
 `}`  
 
 `home {`  
 
-    `users {`  
+    users {
 
-    `}`  
+    }
 
 `}`  
 
@@ -42,17 +42,17 @@ This is an up-to-date default config:
 
 `mysql {`  
 
-    `database=Mutes`  
+    database=Mutes
 
-    `host="localhost"`  
+    host="localhost"
 
-    `password=cat`  
+    password=cat
 
-    `port="8080"`  
+    port="8080"
 
-    `use=true`  
+    use=true
 
-    `username=HassanS6000`  
+    username=HassanS6000
 
 `}`  
 
