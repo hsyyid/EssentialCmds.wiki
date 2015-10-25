@@ -1,1 +1,1 @@
-Welcome to the SpongeEssentialCmds wiki! More coming soon.
+Welcome to the EssentialCmds wiki! More coming soon.
